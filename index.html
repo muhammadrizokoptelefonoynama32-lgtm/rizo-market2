@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="dark">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rizo Market — Mini Marketplace + AI</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+<aside class="sb" id="sb"></aside>
+<div class="main">
+  <div class="tb">
+    <a class="lg" href="#home">Rizo<i>Market</i></a>
+    <div class="sr"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="M21 21l-5-5"/></svg><input id="q" type="search" placeholder="Mahsulot qidirish…" aria-label="Qidiruv"></div>
+    <button class="ib" data-tgl="1" aria-label="Rejimni almashtirish" id="thb"></button>
+    <button class="ib" data-go="cart" aria-label="Savatcha" id="cb"></button>
+    <div id="us"></div>
+  </div>
+  <div id="view"></div><footer class="ftr"><div class="ftg"><div><a class="lg" href="#home" style="padding:0 0 10px">Rizo<i>Market</i></a><p style="margin:0;max-width:34ch">Mini Marketplace + AI: mahsulotlarni koʻring, qidiring, savatchaga qoʻshing va AI maslahatchidan tanlovda yordam oling.</p></div><div><b>Xarid</b><a href="#catalog">Katalog</a><a href="#favs">Sevimlilar</a><a href="#compare">Taqqoslash</a><a href="#orders">Buyurtmalarim</a></div><div><b>Xizmat</b><span>🚚 Toshkent boʻylab 1 kun</span><span>↩️ 14 kun ichida qaytarish</span><span>🛡️ Elektronikaga 12 oy kafolat</span></div><div><b>Toʻlov</b><span>Click · Payme</span><span>Uzcard / Humo</span><span>Naqd pul</span></div></div><div class="ftb"><span>© 2026 Rizo Market · Kurs ishi loyihasi</span><span>AI yordamida yaratilgan (vibe coding)</span></div></footer>
+</div>
+</div>
+<nav class="tabs" id="tabs" aria-label="Asosiy menyu"></nav>
+<button class="fab" id="fab" title="AI Maslahatchi" aria-label="AI Maslahatchi">
+  <span class="fab-glow"></span>
+  <span class="fab-content">🤖 <span class="fab-label">AI Maslahat</span></span>
+</button>
+<section class="chat" id="chat" aria-label="AI yordamchi">
+  <div class="ch">
+    <div class="ch-info">
+      <div class="ai-avatar">🤖<span class="ai-status"></span></div>
+      <div>
+        <div class="ai-title">Rizo AI Maslahatchi</div>
+        <small class="ai-sub">Katalog va sayt boʻyicha 24/7 yordamchi</small>
+      </div>
+    </div>
+    <div class="ch-actions">
+      <button id="clrChat" title="Suhbatni tozalash" aria-label="Tozalash" class="icon-btn">🗑️</button>
+      <button id="x" aria-label="Yopish" class="icon-btn close-btn">✕</button>
+    </div>
+  </div>
+  <div class="msgs" id="msgs" aria-live="polite"></div>
+  <div class="sug" id="sug"></div>
+  <div class="cin">
+    <input id="ci" placeholder="Masalan: noutbuk topib ber yoki yetkazib berish qancha?" aria-label="Savol">
+    <button class="bn" id="send">Yubor</button>
+  </div>
+</section>
+<!-- Ma'lumotlar va Konfiguratsiya -->
+<script src="js/config.js"></script>
+<script src="js/data/categories.js"></script>
+<script src="js/data/faq.js"></script>
+<script src="js/data/products.js"></script>
+
+<!-- Yordamchi vositalar va Xotira -->
+<script src="js/utils/storage.js"></script>
+<script src="js/utils/icons.js"></script>
+<script src="js/utils/helpers.js"></script>
+
+<!-- Modullar -->
+<script src="js/modules/cart.js"></script>
+<script src="js/modules/theme.js"></script>
+<script src="js/modules/ai-assistant.js"></script>
+
+<!-- Sahifalar va Ko'rinishlar (Views) -->
+<script src="js/views/catalog.js"></script>
+<script src="js/views/home.js"></script>
+<script src="js/views/product.js"></script>
+<script src="js/views/checkout.js"></script>
+<script src="js/views/admin.js"></script>
+
+<!-- Marshrutizator va Asosiy Skript -->
+<script src="js/router.js"></script>
+<script src="js/app.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
